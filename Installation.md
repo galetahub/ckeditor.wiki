@@ -1,3 +1,5 @@
+Note: PaperClip requires ImageMagic. Consult PaperClip page for installation details.
+
 ## ActiveRecord + Paperclip
 In your Gemfile:
 ```ruby
