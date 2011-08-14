@@ -20,7 +20,7 @@ Your can install specific version of ckeditor:
 
 Generate models for filebrowser:
 ```ruby
-  rails generate ckeditor:models --orm=active_record
+  rails generate ckeditor:models --orm=active_record --backend=paperclip
 ```
 
 Include "app/models/ckeditor" folder for autoload:
@@ -28,11 +28,12 @@ Include "app/models/ckeditor" folder for autoload:
   config.autoload_paths += %W(#{config.root}/app/models/ckeditor)
 ```
 
-## Mongoid + Paperclip
+## ActiveRecord + carrierwave
 In your Gemfile:
 ```ruby
   gem "ckeditor"
-  gem 'mongoid-paperclip', :require => 'mongoid_paperclip'
+  gem "carrierwave"
+  gem "mini_magick"
 ```
 
 Run ckeditor install generator for download the last [ckeditor version](http://ckeditor.com/download/releases):
@@ -42,10 +43,11 @@ Run ckeditor install generator for download the last [ckeditor version](http://c
 
 Generate models for filebrowser:
 ```ruby
-  rails generate ckeditor:models --orm=mongoid
+  rails generate ckeditor:models --orm=active_record --backend=carrierwave
 ```
 
 Include "app/models/ckeditor" folder for autoload:
 ``` ruby
   config.autoload_paths += %W(#{config.root}/app/models/ckeditor)
 ```
+
