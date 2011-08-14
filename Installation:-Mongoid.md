@@ -1,16 +1,20 @@
 ## Mongoid + Paperclip
+
 In your Gemfile:
+
 ```ruby
   gem "ckeditor"
   gem 'mongoid-paperclip', :require => 'mongoid_paperclip'
 ```
 
 Run ckeditor install generator for download the last [ckeditor version](http://ckeditor.com/download/releases):
+
 ```ruby
   rails generate ckeditor:install
 ```
 
 Generate models for filebrowser:
+
 ```ruby
   rails generate ckeditor:models --orm=mongoid --backend=paperclip
 ```
