@@ -20,6 +20,7 @@ Generate models for filebrowser:
 ```
 
 Include "app/models/ckeditor" folder for autoload:
+
 ``` ruby
   config.autoload_paths += %W(#{config.root}/app/models/ckeditor)
 ```
@@ -45,6 +46,7 @@ Generate models for filebrowser:
 ```
 
 Include "app/models/ckeditor" folder for autoload:
+
 ``` ruby
   config.autoload_paths += %W(#{config.root}/app/models/ckeditor)
 ```
