@@ -1,4 +1,4 @@
-### Steps to add new skin to your `Ckeditor`:
+### Steps to add new skin to `Ckeditor`:
  * Download the skin from [Here][1].
  * Place it under **`ckeditor/skins`** folder, if you dont have **`skins`** folder then you need create one.
  * Add below line to **`ckeditor/config.js`** file.
